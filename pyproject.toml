@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "h5io>=0.2.5",
     "llvmlite>=0.45.1",
     "py-neuromodulation>=0.1.4",
 ]
